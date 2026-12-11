@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ali Zahidi
 
-<!--
-**zahidiali1/zahidiali1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps and enjoy mixing code, design, and AI to make useful products, based in France and originally from Morocco.
 
-Here are some ideas to get you started:
+If an idea comes to my mind, chances of making it happen are big.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I mainly work with TypeScript, Angular, HTML, CSS, Bootstrap, JavaScript, PHP, Symfony, MySQL and Doctrine. I'm still learning so I can handle any situation in any code, and that's what I like about programming and coding.
+
+- My recent project: [App Gestion Congé](https://github.com/zahidiali1/App-Gestion-Conge) (Angular + Symfony leave-management app)
+- Built also: [MasterMind Game](https://github.com/zahidiali1/MasterMind-Game) (C + SDL2)
+- Portfolio: [Portfolio](https://zahidiali1.github.io/My-Portfolio/) (HTML + CSS + JS)
+- Reach me: [LinkedIn](https://www.linkedin.com/in/ali-zahidi-322400200/) | zahidiali2007@gmail.com
+
+
+## Tech
+`Angular` `TypeScript` `PHP` `Symfony` `MySQL` `C` `SDL2` `HTML` `CSS` `JavaScript`

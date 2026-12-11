@@ -11,6 +11,8 @@ I mainly work with TypeScript, Angular, HTML, CSS, Bootstrap, JavaScript, PHP, S
 - Portfolio: [Portfolio](https://zahidiali1.github.io/My-Portfolio/) (HTML + CSS + JS)
 - Reach me: [LinkedIn](https://www.linkedin.com/in/ali-zahidi-322400200/) | zahidiali2007@gmail.com
 
+And there's a private project that I can't make it public due to some coordinates and critical informations, I'm going to keep it's link here : [MWatch E-commerce Website](https://mwatch.gt.tc)
+
 
 ## Tech
 `Angular` `TypeScript` `PHP` `Symfony` `MySQL` `C` `SDL2` `HTML` `CSS` `JavaScript`

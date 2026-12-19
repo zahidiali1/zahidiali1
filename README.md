@@ -15,4 +15,4 @@ And there's a private project that I can't make it public due to some coordinate
 
 
 ## Tech
-`Angular` `TypeScript` `PHP` `Symfony` `MySQL` `C` `SDL2` `HTML` `CSS` `JavaScript`
+`Angular` `TypeScript` `PHP` `Symfony` `MySQL` `C` `SDL2` `HTML` `CSS` `JavaScript` `PostgreSQL`
